@@ -10,7 +10,11 @@
 
 # Render Pipeline
 
-* Batch rendering
+## Batch rendering
+
+## Simple Material System
+
+## Blinn Phong shading
 
 # 3d rendering
 
@@ -41,3 +45,5 @@
 ### Diagnostics
 
 ### Tracing
+
+not to be confused with ray tracing
